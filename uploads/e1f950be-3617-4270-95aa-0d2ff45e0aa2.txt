@@ -1,0 +1,16 @@
+Development and Donation
+
+           Tae-Wan Kim
+
+First, we must rise.
+First, we must build.
+First, we must achieve.
+
+Then, there will be room to share...
+
+
+W-donation (WDM)
+Network: Base
+Symbol: WDM
+Contract: 0x4C154CaF238efD0811e15D9b30d074358F6468D1
+Website: https://my-oracle-v0zt.onrender.com
